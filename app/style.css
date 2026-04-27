@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+
+
+/* colors */
+/* primary: "#fea928", */
+
+
+@theme {
+  --color-primary: #fea928;
+  --color-secondry: #ed8900
+}
+
+
+
+
+#bgimage1 {
+  background-image: url('../public/assets/website/orange-pattern.jpg');
+}
+
+
+#bgimage2 {
+  background-image: url('../public/assets/website/footer-pattern.jpg');
+  background-position: bottom;
+
+}
